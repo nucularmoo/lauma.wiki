@@ -20,7 +20,7 @@
 
 ## 3. Täytä oleelliset kentät 
 
-Ilmaise itsesi mahdollisimman selvästi ja tarkasti siten, että haluamasi muutos tai lisäys voidaan sellaisenaan käsittää. Seuraathan hyviä tapoja, netikettiä sekä GitHub:in yhteisiä yhteisösääntöjä! Hyvin kirjoitetut issuet ovat nopeampia ja helpompia käsitellä.
+Ilmaise itsesi mahdollisimman selvästi ja tarkasti siten, että haluamasi muutos tai lisäys voidaan sellaisenaan käsittää. Seuraathan hyviä tapoja, netikettiä sekä GitHub:in yhteisiä yhteisösääntöjä! Hyvin kirjoitetut issuet ovat kiinnostavampia, nopeampia ja helpompia käsitellä. Kirjoitathan selvän otsikon, sekä selkeän ja tiiviin selityksen materiaaleineen.
 
 ***
 
