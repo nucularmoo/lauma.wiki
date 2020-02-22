@@ -1,6 +1,6 @@
 ## Ohjeet Issueiden tekemiselle
 
-https://github.com/nucularmoo/lauma/blob/master/doc/wiki/img/findIssueButtonOnGitHubProjectMain.png
+![Finding the Issue button](https://github.com/nucularmoo/lauma/blob/master/doc/wiki/img/findIssueButtonOnGitHubProjectMain.png)
 
 https://github.com/nucularmoo/lauma/blob/master/doc/wiki/img/findNewIssueButtonOnIssuesPanel.png
 
